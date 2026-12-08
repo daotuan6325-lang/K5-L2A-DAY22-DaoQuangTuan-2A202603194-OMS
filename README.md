@@ -12,7 +12,6 @@ Bắt đầu bằng [fork và clone](STUDENT_LAB.md#bước-0--fork-và-clone). 
 | [SUBMISSION.md](SUBMISSION.md) | tên repo, tệp cần nộp và kênh LMS |
 | [CHECKPOINTS.md](CHECKPOINTS.md) | sản phẩm và cách tự kiểm theo từng mốc |
 | [RUBRIC.md](RUBRIC.md) | tiêu chí, điểm và điều kiện chấm |
-| [RULES.md](RULES.md) | quy tắc làm nhóm, sử dụng dữ liệu và công cụ |
 | [TEAM.md](TEAM.md) | mẫu thông tin nhóm và phân công |
 | [docs/GUIDELINE.md](docs/GUIDELINE.md) | lớp nhãn, seat map, pose, QC 4 |
 | [docs/DECISIONS.md](docs/DECISIONS.md) | chỗ thu nhỏ so với plan 60 ảnh, và chỗ gold không chấm |
